@@ -12,7 +12,7 @@
         "complain": "^1.6.0",
         "events-light": "^1.0.5",
         "listener-tracker": "^2.0.0",
-        "minimatch": "^3.0.4",
+        "minimatch": "^10.2.2",
         "raptor-util": "^3.2.0",
         "resolve-from": "^5.0.0",
         "self-closing-tags": "^1.0.1",
